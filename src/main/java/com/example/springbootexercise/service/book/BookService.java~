@@ -1,0 +1,39 @@
+package com.example.springbootexercise.service.book;
+
+import com.example.springbootexercise.model.Book;
+import org.springframework.stereotype.Service;
+
+import java.util.Optional;
+
+@Service
+public class BookService implements IBookService {
+    @Override
+    public Iterable<Book> findAll() {
+        return null;
+    }
+
+    @Override
+    public Optional<Book> findById(Long id) {
+        return Optional.empty();
+    }
+
+    @Override
+    public Book save(Book book) {
+        return null;
+    }
+
+    @Override
+    public void delete(Long id) {
+
+    }
+
+    @Override
+    public Iterable<Book> findByTitle(String title) {
+        return null;
+    }
+
+    @Override
+    public Iterable<Book> findByAuthor(String author) {
+        return null;
+    }
+}
